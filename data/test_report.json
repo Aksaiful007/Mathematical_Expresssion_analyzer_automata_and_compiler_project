@@ -1,0 +1,41 @@
+{
+    "generated_at": "2026-12-05T19:51:06+06:00",
+    "statistics": {
+        "total": 2,
+        "successful": 2,
+        "failed": 0,
+        "success_rate": 100.0
+    },
+    "records": [
+        {
+            "id": "8e88b4e7-48b0-4a83-a684-f7ec35ea024d",
+            "timestamp": "2026-12-05T03:10:18+06:00",
+            "expression": "(10 + 5) * (8 - 3)",
+            "status": "SUCCESS",
+            "result": {
+                "success": true,
+                "final_result": "75"
+            },
+            "errors": [],
+            "metadata": {
+                "source": "Evaluation",
+                "workspace": "Expression Evaluation"
+            }
+        },
+        {
+            "id": "2159154b-f8a1-4c7a-88df-e51fd789f341",
+            "timestamp": "2026-12-05T02:53:33+06:00",
+            "expression": "(12 + 8) * 3 - 10 / 2",
+            "status": "SUCCESS",
+            "result": {
+                "success": true,
+                "final_result": "55"
+            },
+            "errors": [],
+            "metadata": {
+                "source": "Expression Analyzer",
+                "workspace": "Integrated Analysis"
+            }
+        }
+    ]
+}

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MathFlow Analysis Report</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f1f5f9;
+        color: #1e293b;
+        margin: 0;
+        padding: 35px;
+    }
+
+    .container {
+        max-width: 1150px;
+        margin: auto;
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+    }
+
+    h1 {
+        color: #1d4ed8;
+        margin-bottom: 5px;
+    }
+
+    .subtitle {
+        color: #64748b;
+        margin-bottom: 25px;
+    }
+
+    .stats {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 15px;
+        margin-bottom: 30px;
+    }
+
+    .stat {
+        background: #f1f5f9;
+        padding: 18px;
+        border-radius: 9px;
+    }
+
+    .stat h2 {
+        margin: 5px 0;
+        font-size: 26px;
+    }
+
+    .stat p {
+        margin: 0;
+        color: #64748b;
+        font-size: 12px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+    }
+
+    th, td {
+        padding: 12px;
+        border-bottom: 1px solid #e2e8f0;
+        text-align: left;
+        font-size: 13px;
+    }
+
+    th {
+        background: #eff6ff;
+    }
+
+    code {
+        font-family: Consolas, monospace;
+    }
+
+    .success {
+        color: #16a34a;
+        font-weight: bold;
+    }
+
+    .failed {
+        color: #dc2626;
+        font-weight: bold;
+    }
+
+    @media print {
+        body {
+            background: white;
+            padding: 0;
+        }
+
+        .container {
+            box-shadow: none;
+        }
+    }
+</style>
+</head>
+
+<body>
+<div class="container">
+
+    <h1>MathFlow Analysis Report</h1>
+
+    <p class="subtitle">
+        Generated: 2026-12-05T19:51:06+06:00
+    </p>
+
+    <div class="stats">
+        <div class="stat">
+            <p>TOTAL ANALYSES</p>
+            <h2>2</h2>
+        </div>
+
+        <div class="stat">
+            <p>SUCCESSFUL</p>
+            <h2>2</h2>
+        </div>
+
+        <div class="stat">
+            <p>FAILED</p>
+            <h2>0</h2>
+        </div>
+
+        <div class="stat">
+            <p>SUCCESS RATE</p>
+            <h2>100.0%</h2>
+        </div>
+    </div>
+
+    <h2>Analysis Records</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Expression</th>
+                <th>Status</th>
+                <th>Result</th>
+                <th>Errors</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            
+                <tr>
+                    <td>2026-12-05T03:10:18+06:00</td>
+                    <td><code>(10 + 5) * (8 - 3)</code></td>
+                    <td class="success">
+                        SUCCESS
+                    </td>
+                    <td>75</td>
+                    <td>—</td>
+                </tr>
+                
+                <tr>
+                    <td>2026-12-05T02:53:33+06:00</td>
+                    <td><code>(12 + 8) * 3 - 10 / 2</code></td>
+                    <td class="success">
+                        SUCCESS
+                    </td>
+                    <td>55</td>
+                    <td>—</td>
+                </tr>
+                
+        </tbody>
+    </table>
+
+</div>
+</body>
+</html>
